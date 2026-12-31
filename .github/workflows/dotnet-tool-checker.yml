@@ -2,9 +2,9 @@
 
 name: .NET tool checker
 
+# The weekday schedule was removed because this repository is not actively
+# maintained. Run this workflow by hand from the Actions tab if needed.
 on:
-  schedule:
-    - cron: "0 12 * * 1-5"
   workflow_dispatch:
 
 env:
